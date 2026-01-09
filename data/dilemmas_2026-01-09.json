@@ -1,0 +1,140 @@
+[
+    {
+        "team": "Real Madrid",
+        "date": "2026-01-09",
+        "news_count": 97,
+        "game_data": {
+            "dilemmas": [
+                {
+                    "headline": "El Real Madrid considera que Simeone ha traspasado el límite",
+                    "situation": "¿Cómo manejarás las provocaciones de Simeone en el próximo partido?",
+                    "option_a": {
+                        "text": "Ignorar y enfocarse en el juego",
+                        "impact": {
+                            "fans": 10,
+                            "board": 5,
+                            "players": 0
+                        }
+                    },
+                    "option_b": {
+                        "text": "Responder a las provocaciones",
+                        "impact": {
+                            "fans": -10,
+                            "board": -5,
+                            "players": 10
+                        }
+                    }
+                },
+                {
+                    "headline": "Real Madrid pasa a la final de la Supercopa de España",
+                    "situation": "¿Cambiarás la alineación para la final contra el Barcelona?",
+                    "option_a": {
+                        "text": "Mantener la alineación actual",
+                        "impact": {
+                            "fans": 5,
+                            "board": 10,
+                            "players": 5
+                        }
+                    },
+                    "option_b": {
+                        "text": "Realizar cambios estratégicos",
+                        "impact": {
+                            "fans": -5,
+                            "board": -10,
+                            "players": 10
+                        }
+                    }
+                },
+                {
+                    "headline": "Victoria del Real Madrid ante el Atlético en la semifinal",
+                    "situation": "¿Celebrarás la victoria o mantendrás el enfoque en la final?",
+                    "option_a": {
+                        "text": "Celebrar con el equipo",
+                        "impact": {
+                            "fans": 15,
+                            "board": 0,
+                            "players": 10
+                        }
+                    },
+                    "option_b": {
+                        "text": "Mantener el enfoque en la final",
+                        "impact": {
+                            "fans": -5,
+                            "board": 10,
+                            "players": -5
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "team": "FC Barcelona",
+        "date": "2026-01-09",
+        "news_count": 90,
+        "game_data": {
+            "dilemmas": [
+                {
+                    "headline": "Íñigo Martínez: 'No puedo volver al Barcelona, es imposible que Laporta suelte tanta pasta'",
+                    "situation": "¿Priorizarías el fichaje de un defensa caro o confiar en la cantera?",
+                    "option_a": {
+                        "text": "Fichar un defensa caro",
+                        "impact": {
+                            "fans": 10,
+                            "board": -10,
+                            "players": -5
+                        }
+                    },
+                    "option_b": {
+                        "text": "Confiar en la cantera",
+                        "impact": {
+                            "fans": -10,
+                            "board": 10,
+                            "players": 5
+                        }
+                    }
+                },
+                {
+                    "headline": "FC Barcelona vs. Real Madrid, Final de la Supercopa de España",
+                    "situation": "¿Reservarías a jugadores clave o jugarías con el mejor once?",
+                    "option_a": {
+                        "text": "Reservar a jugadores clave",
+                        "impact": {
+                            "fans": -5,
+                            "board": 5,
+                            "players": 10
+                        }
+                    },
+                    "option_b": {
+                        "text": "Jugar con el mejor once",
+                        "impact": {
+                            "fans": 15,
+                            "board": 0,
+                            "players": -10
+                        }
+                    }
+                },
+                {
+                    "headline": "Fabrizio Romano confirma que la vuelta de Joao Cancelo al FC Barcelona es cuestión de tiempo",
+                    "situation": "¿Apostarías por Cancelo o mantener a los actuales defensas?",
+                    "option_a": {
+                        "text": "Apostar por Cancelo",
+                        "impact": {
+                            "fans": 20,
+                            "board": -5,
+                            "players": 0
+                        }
+                    },
+                    "option_b": {
+                        "text": "Mantener a los actuales defensas",
+                        "impact": {
+                            "fans": -20,
+                            "board": 10,
+                            "players": 10
+                        }
+                    }
+                }
+            ]
+        }
+    }
+]

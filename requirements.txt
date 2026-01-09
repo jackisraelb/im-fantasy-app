@@ -1,9 +1,9 @@
-streamlit
+openai
 pandas
-numpy
-plotly
-gspread
-google-auth
-google-auth-oauthlib
-google-auth-httplib2
-oauth2client
+news-please
+trafilatura
+feedparser
+supabase
+python-dotenv
+requests
+lxml_html_clean

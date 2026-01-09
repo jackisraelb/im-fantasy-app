@@ -1,0 +1,290 @@
+[
+    {
+        "team": "Real Madrid",
+        "date": "2026-01-09",
+        "news_count_filtered": 25,
+        "game_data": {
+            "dilemmas": [
+                {
+                    "headline": "Real Madrid avanza a la final de la Supercopa",
+                    "situation": "El Real Madrid se impone al Atlético y llega a la final contra el Barça.",
+                    "type": "ACTUALIDAD",
+                    "option_a": {
+                        "text": "Celebrar en grande la victoria con una fiesta abierta al público",
+                        "impact": {
+                            "fans": 20,
+                            "board": -10,
+                            "players": 5
+                        }
+                    },
+                    "option_b": {
+                        "text": "Mantener un perfil bajo y concentrar al equipo en el próximo partido",
+                        "impact": {
+                            "fans": -10,
+                            "board": 15,
+                            "players": 0
+                        }
+                    },
+                    "option_c": {
+                        "text": "Organizar una celebración privada para el equipo y su familia",
+                        "impact": {
+                            "fans": 5,
+                            "board": 5,
+                            "players": 10
+                        }
+                    }
+                },
+                {
+                    "headline": "La tensión entre Simeone y Vinicius aumenta",
+                    "situation": "El Real Madrid está molesto por la provocación de Simeone hacia Vinicius.",
+                    "type": "GESTION",
+                    "option_a": {
+                        "text": "Realizar una declaración pública en defensa de Vinicius",
+                        "impact": {
+                            "fans": 15,
+                            "board": -5,
+                            "players": 10
+                        }
+                    },
+                    "option_b": {
+                        "text": "Ignorar la situación y enfocarse en el rendimiento del equipo",
+                        "impact": {
+                            "fans": -5,
+                            "board": 10,
+                            "players": 0
+                        }
+                    },
+                    "option_c": {
+                        "text": "Hablar directamente con Simeone para resolver las tensiones",
+                        "impact": {
+                            "fans": 0,
+                            "board": 5,
+                            "players": 5
+                        }
+                    }
+                },
+                {
+                    "headline": "Los abonos para la próxima temporada están en discusión",
+                    "situation": "Los precios de los abonos para el próximo año han generado malestar entre los socios.",
+                    "type": "VESTUARIO",
+                    "option_a": {
+                        "text": "Reducir los precios de los abonos para mantener a la afición contenta",
+                        "impact": {
+                            "fans": 20,
+                            "board": -15,
+                            "players": 0
+                        }
+                    },
+                    "option_b": {
+                        "text": "Mantener los precios actuales para asegurar la estabilidad financiera",
+                        "impact": {
+                            "fans": -15,
+                            "board": 20,
+                            "players": -5
+                        }
+                    },
+                    "option_c": {
+                        "text": "Ofrecer descuentos exclusivos a los socios más leales",
+                        "impact": {
+                            "fans": 10,
+                            "board": 5,
+                            "players": 5
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "team": "FC Barcelona",
+        "date": "2026-01-09",
+        "news_count_filtered": 25,
+        "game_data": {
+            "dilemmas": [
+                {
+                    "headline": "El regreso de Íñigo Martínez",
+                    "situation": "Íñigo Martínez afirma que es imposible volver al Barça por motivos económicos.",
+                    "type": "ACTUALIDAD",
+                    "option_a": {
+                        "text": "Intenta convencer a Laporta de que haga un esfuerzo por su regreso.",
+                        "impact": {
+                            "fans": 20,
+                            "board": -15,
+                            "players": 5
+                        }
+                    },
+                    "option_b": {
+                        "text": "Desestima su regreso y busca talento en la cantera.",
+                        "impact": {
+                            "fans": -10,
+                            "board": 10,
+                            "players": 0
+                        }
+                    },
+                    "option_c": {
+                        "text": "Mantiene la puerta abierta para futuras negociaciones, pero sin comprometerse.",
+                        "impact": {
+                            "fans": 5,
+                            "board": 0,
+                            "players": 5
+                        }
+                    }
+                },
+                {
+                    "headline": "La final de la Supercopa de España",
+                    "situation": "El Barça se enfrentará al Real Madrid en la Supercopa. La presión es alta.",
+                    "type": "GESTION",
+                    "option_a": {
+                        "text": "Organiza un evento masivo para que los aficionados apoyen al equipo en Jeddah.",
+                        "impact": {
+                            "fans": 15,
+                            "board": -10,
+                            "players": 5
+                        }
+                    },
+                    "option_b": {
+                        "text": "Reduce costos y envía a un número limitado de aficionados al partido.",
+                        "impact": {
+                            "fans": -20,
+                            "board": 15,
+                            "players": 0
+                        }
+                    },
+                    "option_c": {
+                        "text": "Fomenta la participación de los aficionados a través de redes sociales.",
+                        "impact": {
+                            "fans": 10,
+                            "board": 0,
+                            "players": 5
+                        }
+                    }
+                },
+                {
+                    "headline": "Rendimiento de Raphinha",
+                    "situation": "Raphinha ha destacado como uno de los mejores brasileños del Barça en la historia.",
+                    "type": "VESTUARIO",
+                    "option_a": {
+                        "text": "Premia a Raphinha con un aumento de sueldo y reconocimiento especial.",
+                        "impact": {
+                            "fans": 10,
+                            "board": -5,
+                            "players": 15
+                        }
+                    },
+                    "option_b": {
+                        "text": "Mantén los salarios estables y evita favoritismos en el vestuario.",
+                        "impact": {
+                            "fans": -5,
+                            "board": 10,
+                            "players": -10
+                        }
+                    },
+                    "option_c": {
+                        "text": "Organiza una charla motivacional con todo el equipo, destacando el esfuerzo de Raphinha.",
+                        "impact": {
+                            "fans": 5,
+                            "board": 0,
+                            "players": 10
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "team": "Atletico de Madrid",
+        "date": "2026-01-09",
+        "news_count_filtered": 25,
+        "game_data": {
+            "dilemmas": [
+                {
+                    "headline": "Derrota dolorosa en la Supercopa",
+                    "situation": "El Atlético pierde 1-2 contra el Real Madrid en semifinales de la Supercopa.",
+                    "type": "ACTUALIDAD",
+                    "option_a": {
+                        "text": "Reforzar la plantilla con un fichaje estelar para recuperar la confianza.",
+                        "impact": {
+                            "fans": 20,
+                            "board": -15,
+                            "players": 10
+                        }
+                    },
+                    "option_b": {
+                        "text": "Mantener el enfoque en el desarrollo de jóvenes talentos y no hacer fichajes.",
+                        "impact": {
+                            "fans": -10,
+                            "board": 10,
+                            "players": 0
+                        }
+                    },
+                    "option_c": {
+                        "text": "Revisar tácticas y preparar un análisis detallado del partido para mejorar.",
+                        "impact": {
+                            "fans": 5,
+                            "board": 0,
+                            "players": 5
+                        }
+                    }
+                },
+                {
+                    "headline": "Tensión en el vestuario",
+                    "situation": "Los jugadores están descontentos por las decisiones tácticas del entrenador en el derbi.",
+                    "type": "VESTUARIO",
+                    "option_a": {
+                        "text": "Escuchar las quejas de los jugadores y ajustar la táctica para el próximo partido.",
+                        "impact": {
+                            "fans": 10,
+                            "board": -5,
+                            "players": 15
+                        }
+                    },
+                    "option_b": {
+                        "text": "Mantener la estrategia actual y enfocarse en la disciplina del equipo.",
+                        "impact": {
+                            "fans": -15,
+                            "board": 10,
+                            "players": -5
+                        }
+                    },
+                    "option_c": {
+                        "text": "Reforzar la comunicación con el equipo y crear un ambiente de confianza.",
+                        "impact": {
+                            "fans": 0,
+                            "board": 5,
+                            "players": 10
+                        }
+                    }
+                },
+                {
+                    "headline": "Abonos en crisis",
+                    "situation": "La afición está descontenta con el precio de los abonos tras la reciente derrota.",
+                    "type": "GESTION",
+                    "option_a": {
+                        "text": "Reducir el precio de los abonos para mejorar la relación con la afición.",
+                        "impact": {
+                            "fans": 15,
+                            "board": -20,
+                            "players": 5
+                        }
+                    },
+                    "option_b": {
+                        "text": "Mantener los precios actuales para asegurar la estabilidad financiera del club.",
+                        "impact": {
+                            "fans": -20,
+                            "board": 15,
+                            "players": 0
+                        }
+                    },
+                    "option_c": {
+                        "text": "Introducir un sistema de descuentos para los abonos de las próximas temporadas.",
+                        "impact": {
+                            "fans": 5,
+                            "board": 0,
+                            "players": 5
+                        }
+                    }
+                }
+            ]
+        }
+    }
+]
